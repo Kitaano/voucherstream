@@ -1,0 +1,22 @@
+{
+  "name": "voucher-postgres",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "voucher",
+    "database.password": "voucher",
+    "database.dbname": "voucherdb",
+    "topic.prefix": "voucher",
+    "plugin.name": "pgoutput",
+    "slot.name": "voucher_slot",
+    "publication.autocreate.mode": "filtered",
+    "table.include.list": "public.users,public.brands,public.orders,public.payments,public.redemptions",
+    "decimal.handling.mode": "string",
+    "tombstones.on.delete": "false",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "false",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false"
+  }
+}
