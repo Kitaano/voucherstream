@@ -47,11 +47,11 @@ ALTER TABLE orders REPLICA IDENTITY FULL;
 
 -- Fictional brands
 INSERT INTO brands (name, category) VALUES
-  ('ShopNest',  'Marketplace'),
-  ('StyleHub',  'Fashion'),
-  ('FoodRush',  'Food'),
-  ('CineMax',   'Entertainment'),
-  ('TechBay',   'Electronics'),
-  ('GlowUp',    'Beauty'),
-  ('TravelGo',  'Travel'),
-  ('BookWorm',  'Books');
+  ('Amazon',  'Marketplace'),
+  ('Lifestyle',  'Fashion'),
+  ('BurgerKing',  'Food'),
+  ('Netflix',   'Entertainment'),
+  ('RelianceDigital',   'Electronics'),
+  ('SugarCosmetics',    'Beauty'),
+  ('MakeMyTrip',  'Travel'),
+  ('FirstCry',  'Baby');

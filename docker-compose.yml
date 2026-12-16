@@ -9,7 +9,7 @@ services:
     # logical WAL is what lets Debezium read row-level changes
     command: ["postgres", "-c", "wal_level=logical", "-c", "max_replication_slots=4", "-c", "max_wal_senders=4"]
     ports:
-      - "5432:5432"
+      - "5434:5432"
     volumes:
       - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
       - pgdata:/var/lib/postgresql/data
